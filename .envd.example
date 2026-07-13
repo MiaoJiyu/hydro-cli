@@ -1,0 +1,29 @@
+# Hydro CLI — local environment configuration template
+#
+# Copy this file to `.envd` and fill in YOUR values:
+#     cp .envd.example .envd
+#
+# `.envd` is gitignored and MUST NOT be committed — it holds the real
+# HydroOJ server address and any other local secrets.
+#
+# How it is loaded
+# -----------------
+# On startup hydro-cli loads `.envd` (preferred) then falls back to `.env`
+# via a small dependency-free parser in internal/config. Existing process
+# environment variables always take precedence over values in these files,
+# so you can also export the variables directly in your shell instead:
+#     export HYDRO_CLI_BASE_URL=https://hydro.example.com/
+#
+# Supported variables
+# -------------------
+# HYDRO_CLI_BASE_URL
+#   Base URL of the HydroOJ server. Required for first-time setup; it is
+#   offered as the default when you run `hydro-cli env`. After setup the
+#   value is persisted (0600) to ~/.hydro-cli/config.json and used by the
+#   login / submit / history commands.
+HYDRO_CLI_BASE_URL=https://hydro.example.com/
+
+# HYDRO_CLI_DEFAULT_LANG
+#   Default submission language used by `submit` when no language is given
+#   on the command line. Optional; defaults to cc.cc17o2.
+HYDRO_CLI_DEFAULT_LANG=cc.cc17o2

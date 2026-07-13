@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────
+# Secrets / local environment  (NEVER commit — they hold the real
+# server URL and any other local secrets)
+# ─────────────────────────────────────────────────────────────
+.env
+.envd
+.env.local
+.env.*.local
+
+# ─────────────────────────────────────────────────────────────
+# Build artifacts
+# ─────────────────────────────────────────────────────────────
+dist/
+# `go build` output (non-cross-compile local build)
+/hydro-cli
+hydro-cli.exe
+*.exe
+
+# Go test / coverage output
+*.test
+*.out
+coverage.out
+*.cover
+
+# Go workspace files
+go.work
+go.work.sum
+
+# ─────────────────────────────────────────────────────────────
+# Editor / IDE
+# ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+.project
+.settings/
+
+# ─────────────────────────────────────────────────────────────
+# OS noise
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
